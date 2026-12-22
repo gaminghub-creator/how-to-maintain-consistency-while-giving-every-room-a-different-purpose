@@ -1,0 +1,2 @@
+# how-to-maintain-consistency-while-giving-every-room-a-different-purpose
+A professionally designed modern residential interior showing a cohesive open-plan home with clearly differentiated functional spaces. The composition captures a living area, dining space, and adjoining reading corner, each serving a distinct purpose while maintaining a consistent interior design language through coordinated neutral colors,
